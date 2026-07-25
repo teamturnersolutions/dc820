@@ -1,0 +1,28 @@
+{
+  "messages": [
+    {
+      "time": 1776327293.5975316,
+      "sender": "840d7d1ac240478485129c5dea891dbf",
+      "raw_time": false,
+      "body": "/auth\n",
+      "type": "msg",
+      "id": "07c86920-7d06-4b14-92ac-cfc96bbf05ca"
+    }
+  ],
+  "users": {
+    "840d7d1ac240478485129c5dea891dbf": {
+      "avatar_url": null,
+      "initials": "AA",
+      "username": "840d7d1ac240478485129c5dea891dbf",
+      "bot": false,
+      "color": "var(--jp-collaborator-color3)",
+      "name": "Anonymous Ananke",
+      "display_name": "Anonymous Ananke",
+      "mention_name": "Anonymous-Ananke"
+    }
+  },
+  "attachments": {},
+  "metadata": {
+    "id": "36415af7-be88-4c09-8e2c-afde0664450c"
+  }
+}
